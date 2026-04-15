@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Predictor</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="logo">📈</div>
+      <div>
+        <h1>Stock Predictor</h1>
+        <p>Analyze stock momentum using technical indicators</p>
+      </div>
+    </section>
+
+    <section class="search-card">
+      <input id="tickerInput" type="text" placeholder="Enter ticker (e.g. AAPL, MSFT, RELIANCE.NS)" />
+      <button id="analyzeBtn" type="button">Analyze</button>
+    </section>
+
+    <section id="alertBox" class="alert" style="display: none;"></section>
+    <section id="resultBox" class="results" style="display: none;"></section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>
